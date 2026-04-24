@@ -1,0 +1,18 @@
+﻿# Maven
+/target/
+.m2repo/
+
+# IDE
+.idea/
+*.iml
+
+# Logs
+*.log
+server.out.log
+server.err.log
+client.out.log
+client.err.log
+
+# OS
+.DS_Store
+Thumbs.db

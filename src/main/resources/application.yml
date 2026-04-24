@@ -1,0 +1,12 @@
+server:
+  port: 8080
+
+jt808:
+  gateway-port: 7611
+  auth-code: AUTH2026
+  command-timeout-ms: 10000
+
+logging:
+  level:
+    root: INFO
+    com.example.jt808: INFO
